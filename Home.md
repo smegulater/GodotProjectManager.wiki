@@ -5,7 +5,7 @@ It automates project creation, engine management, and build handling — similar
 
 > “Because starting a new Godot project should take seconds, not setup manuals.” ✨
 
----
+***
 
 ## Features
 
@@ -33,8 +33,6 @@ It automates project creation, engine management, and build handling — similar
 ### Cross-Platform
 Runs on **Windows**, **macOS**, and **Linux**.
 
----
-
 ## Installation
 
 Install globally using npm:
@@ -47,12 +45,8 @@ Or run it without installation using npx:
 npx gpm new
 ```
 
----
+## 📚 Next Steps
 
-## Next Steps
-
-[Getting Started](https://github.com/smegulater/GodotProjectManager/wiki/Getting-Started)
-
-[Commands](https://github.com/smegulater/GodotProjectManager/wiki/Home/Commands)
-
-[Contributing](https://github.com/smegulater/GodotProjectManager/wiki/Contributing)
+- [Getting Started](https://github.com/smegulater/GodotProjectManager/wiki/Getting-Started)
+- [Commands](https://github.com/smegulater/GodotProjectManager/wiki/Home/Commands)
+- [Contributing](https://github.com/smegulater/GodotProjectManager/wiki/Contributing)
