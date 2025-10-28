@@ -1,13 +1,13 @@
 This guide helps you install Godot Project Manager (GPM), create your first project, and manage your Godot engine versions.
 
-## Prerequisites
 
-Before installing GPM, ensure you have the following:
-
-- Node.js 18+ (includes npm)
-- Git (optional but recommended for version control)
 
 ## 📦 Installing GPM
+
+### Prerequisites
+Before installing GPM, ensure you have the following:
+- Node.js 18+ (includes npm)
+- Git (optional but recommended for version control)
 
 You can install GPM globally using npm:
 ``` bash
